@@ -18,7 +18,7 @@ void intercambiarValores(int* ptrA, int* ptrB);
 int main() {
 
     cout << "=====================================================" << endl;
-    cout << " TALLER INTEGRADOR REPASO - ESTUDIANTE: [Alma Olivola] " << endl;
+    cout << " TALLER INTEGRADOR REPASO - ESTUDIANTE: Alma Olivola " << endl;
     cout << "=====================================================" << endl;
 
     // --- RETO 1: RECURSIVIDAD ---
