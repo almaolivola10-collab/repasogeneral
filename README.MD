@@ -45,16 +45,22 @@ Para compilar y ejecutar el proyecto se necesita:
 Estructura del proyecto
 
 repasogeneral/
+│
 ├── .gitignore
 ├── LICENSE
 ├── README.md
+│
 ├── docs/
 │   ├── manual_usuario_repasogeneral_v1.0.0.pdf
 │   ├── manual_programador_repasogeneral_v1.0.0.pdf
 │   └── Informe_cuestionario_Actividad6_Cpp_v1.0.0.pdf
+│
 ├── src/
 │   └── main.cpp
+│
 └── capturas/
+      ├── ejecucion_repasogeneral.png
+      ├── traza_memoria.png
 
 Compilación
 
