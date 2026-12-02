@@ -1,4 +1,10 @@
-Repaso General en C++
+Estudiante: Alma Olivola
+Materia: Laboratorio de Programación
+Curso: 5.º año
+Actividad: 6 -  Repaso general
+Lenguaje de programación: C++
+Año: 2026
+Institución: Tecnica 1 de Vicente Lopez
 
 Descripción del proyecto
 
