@@ -1,3 +1,13 @@
+/*
+============================================================
+Materia: Laboratorio de Programacion (LPR) - 5to Ano
+Institucion: E.E.S.T. N° 1 - Vicente Lopez
+Archivo: src/main.cpp
+Actividad 9: Repaso general
+Persistencia e historial de partidas
+Alumno: Alma Olivola
+============================================================
+*/
 #include <iostream>
 using namespace std;
 
