@@ -43,7 +43,7 @@ Para compilar y ejecutar el proyecto se necesita:
 *Disponer de una terminal compatible con los comandos utilizados.
 
 Estructura del proyecto
-
+<pre>
 repasogeneral/
 │
 ├── .gitignore
@@ -61,7 +61,7 @@ repasogeneral/
 └── capturas/
       ├── ejecucion_repasogeneral.png
       ├── traza_memoria.png
-
+</pre>
 Compilación
 
 Desde la terminal de VS Code, ubicada en la carpeta principal del proyecto, ejecutar:
