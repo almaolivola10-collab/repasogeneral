@@ -1,3 +1,4 @@
+<pre>
 Estudiante: Alma Olivola
 Materia: Laboratorio de Programación
 Curso: 5.º año
@@ -5,7 +6,7 @@ Actividad: 6 -  Repaso general
 Lenguaje de programación: C++
 Año: 2026
 Institución: Tecnica 1 de Vicente Lopez
-
+</pre>
 Descripción del proyecto
 
 Este proyecto corresponde a la Actividad 6 del Laboratorio de Programación. Consiste en un programa desarrollado en C++ que permite repasar y aplicar conceptos fundamentales de programación mediante tres retos prácticos.
